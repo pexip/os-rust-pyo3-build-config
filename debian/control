@@ -1,27 +1,27 @@
 Source: rust-pyo3-build-config
 Section: rust
-Priority: optional
 Build-Depends: debhelper-compat (= 13),
  dh-sequence-cargo
 Build-Depends-Arch: cargo:native <!nocheck>,
- rustc:native (>= 1.74) <!nocheck>,
+ rustc:native (>= 1.83) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-target-lexicon-0.13+default-dev <!nocheck>
+ librust-target-lexicon-0.13+default-dev (>= 0.13.3) <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Uploaders:
  Jelmer Vernooĳ <jelmer@debian.org>
-Standards-Version: 4.7.2
+Standards-Version: 4.7.3
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/pyo3-build-config]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/pyo3-build-config
 Homepage: https://github.com/pyo3/pyo3
 X-Cargo-Crate: pyo3-build-config
+X-Cargo-Crate-Version: 0.28.2
 
 Package: librust-pyo3-build-config-dev
 Architecture: any
 Multi-Arch: same
 Depends:
  ${misc:Depends},
- librust-target-lexicon-0.13+default-dev
+ librust-target-lexicon-0.13+default-dev (>= 0.13.3)
 Provides:
  librust-pyo3-build-config+abi3-dev (= ${binary:Version}),
  librust-pyo3-build-config+abi3-py310-dev (= ${binary:Version}),
@@ -48,31 +48,31 @@ Provides:
  librust-pyo3-build-config-0+default-dev (= ${binary:Version}),
  librust-pyo3-build-config-0+extension-module-dev (= ${binary:Version}),
  librust-pyo3-build-config-0+resolve-config-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py310-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py311-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py312-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py313-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py314-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py37-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py38-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+abi3-py39-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+default-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+extension-module-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27+resolve-config-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py310-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py311-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py312-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py313-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py314-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py37-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py38-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+abi3-py39-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+default-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+extension-module-dev (= ${binary:Version}),
- librust-pyo3-build-config-0.27.2+resolve-config-dev (= ${binary:Version})
+ librust-pyo3-build-config-0.28-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py310-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py311-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py312-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py313-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py314-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py37-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py38-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+abi3-py39-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+default-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+extension-module-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28+resolve-config-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py310-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py311-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py312-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py313-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py314-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py37-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py38-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+abi3-py39-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+default-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+extension-module-dev (= ${binary:Version}),
+ librust-pyo3-build-config-0.28.2+resolve-config-dev (= ${binary:Version})
 Description: Build configuration for the PyO3 ecosystem - Rust source code
  Source code for Debianized Rust crate "pyo3-build-config"

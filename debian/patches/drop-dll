@@ -18,11 +18,11 @@ Index: pyo3-build-config/Cargo.toml
 -optional = true
 -
  [dependencies.target-lexicon]
- version = "0.13"
+ version = "0.13.3"
  
 -[build-dependencies.python3-dll-a]
 -version = "0.2.12"
 -optional = true
 -
  [build-dependencies.target-lexicon]
- version = "0.13"
+ version = "0.13.3"
